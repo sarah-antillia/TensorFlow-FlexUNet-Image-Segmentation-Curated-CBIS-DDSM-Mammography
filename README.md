@@ -1,9 +1,7 @@
 <h2>TensorFlow-FlexUNet-Image-Segmentation-Curated-CBIS-DDSM-Mammography (2026/03/29)</h2>
 Sarah T. Arai<br>
 Software Laboratory antillia.com<br><br>
-This is the first experiment of Image Segmentation for <b>Curated-CBIS-DDSM-Mammography</b> 
-
- based on 
+This is the first experiment of Image Segmentation for <b>Curated-CBIS-DDSM-Mammography</b> based on 
 our <a href="./src/TensorFlowFlexUNet.py">TensorFlowFlexUNet</a>
  (<b>TensorFlow Flexible UNet Image Segmentation Model for Multiclass</b>), and a 512x512 pixels downscaled PNG
  <a href="https://drive.google.com/file/d/14DB-rQC9OTFsVJQN46VTLDEf1X7zHVdy/view?usp=sharing">
@@ -251,7 +249,7 @@ In this experiment, the training process was stopped at epoch 58 by EarlyStoppin
 
 <br>
 <a href="./projects/TensorFlowFlexUNet/Curated-CBIS-DDSM-Mammography/eval/train_losses.csv">train_losses.csv</a><br>
-<img src="./projects/TensorFlowFlexUNet/Curated-CBIS-DDSM-Mammography/eval/train_losses.png" width="520" height="auto"><br>
+<img src="./projects/TensorFlowFlexUNet/Curated-CBIS-DDSM-Mammography/eval/train_losses.png" width="520" height="auto">
 <br>
 <h3>
 4 Evaluation
